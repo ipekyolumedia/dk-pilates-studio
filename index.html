@@ -618,7 +618,7 @@ section{padding:clamp(90px,12vw,160px) 0}
   var WA='905465448124';
   // header + fab
   var header=document.getElementById('top'),fab=document.getElementById('fab');
-  function onScroll(){var y=window.scrollY;header.classList.toggle('scrolled',y>20);fab.classList.toggle('show',y>600)}
+  function onScroll(){var y=window.scrollY;header.classList.toggle('scrolled',y>20);fab.classList.toggle('show',y>600&&(window.innerHeight+y)<document.documentElement.scrollHeight-220)}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
   // drawer
@@ -666,7 +666,7 @@ section{padding:clamp(90px,12vw,160px) 0}
   // map on click
   document.getElementById('loadMap').addEventListener('click',function(){
     var box=document.getElementById('map');
-    box.innerHTML='<iframe title="DK Pilates Studio konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=DK+P%C4%B0LATES+STUD%C4%B0O,+%C4%B0ncesu+Cd.+36%2FA,+Seyranba%C4%9Flar%C4%B1,+%C3%87ankaya%2FAnkara&ll=39.9185735,32.8673868&z=17&output=embed"></iframe>';
+    box.innerHTML='<iframe title="DK Pilates Studio konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=39.9185735,32.8673868&hl=tr&z=17&output=embed"></iframe>';
   });
 
   // reveal on scroll
